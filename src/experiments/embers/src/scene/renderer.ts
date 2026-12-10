@@ -6,8 +6,6 @@ import { DEG_TO_RAD, IS_SMALL_VIEWPORT } from '../config/parameters.ts';
 import { EMBER_FRAGMENT_SHADER } from '../shaders/ember.frag.ts';
 import { EMBER_VERTEX_SHADER } from '../shaders/ember.vert.ts';
 import type { ThemeMode } from '../types/embers.ts';
-import { Item } from 'three/examples/jsm/inspector/ui/Item.js';
-import { WaterNode } from 'three/examples/jsm/objects/Water2Mesh.js';
 
 export interface EmberUniforms {
   [uniform: string]: THREE.IUniform<unknown>;

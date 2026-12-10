@@ -36,6 +36,14 @@ const R2_PUBLIC_URL = 'https://pub-8402fa6a331e4ef2816e36e19bc1431e.r2.dev';
 
 export const projects: Project[] = [
   {
+    slug: 'embers',
+    title: 'Embers',
+    description:
+      'A particle phoenix that rises from ash and shifts between fire and ice.',
+    stack: ['Three.js', 'TypeScript', 'GLSL'],
+    accent: 'blue',
+  },
+  {
     slug: 'dough',
     title: 'Dough',
     description:
