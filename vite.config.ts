@@ -70,6 +70,7 @@ export default defineConfig({
         daze: resolve(__dirname, 'src/experiments/daze/index.html'),
         koi: resolve(__dirname, 'src/experiments/koi/index.html'),
         dough: resolve(__dirname, 'src/experiments/dough/index.html'),
+        embers: resolve(__dirname, 'src/experiments/embers/index.html'),
       },
       output: {
         manualChunks(id) {
